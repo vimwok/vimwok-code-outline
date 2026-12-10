@@ -1,4 +1,4 @@
-# Code outline
+# vimwok-code-outline
 
 A code outline and a picker for document symbols.
 
@@ -6,7 +6,7 @@ A code outline and a picker for document symbols.
 require("nvim_code_outline").setup()
 ```
 
-Setup uses Aerial. The separate `nvim_code_outline.inspector` module uses nvim-editor-core, an attached language server and Telescope.
+Setup uses Aerial. The separate `nvim_code_outline.inspector` module uses vimwok-editor-core, an attached language server and Telescope.
 
 <!-- package-keys -->
 ## Developer profile shortcuts
